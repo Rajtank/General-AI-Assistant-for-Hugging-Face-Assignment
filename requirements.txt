@@ -1,0 +1,14 @@
+gradio>=5.25.2
+requests
+pandas
+smolagents>=1.14.0
+huggingface_hub>=0.27.0
+duckduckgo-search
+wikipedia-api
+youtube-transcript-api
+beautifulsoup4
+markdownify
+openpyxl
+python-dotenv
+Pillow
+pypdf
